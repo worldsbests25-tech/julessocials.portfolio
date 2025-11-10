@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jules Emmanuel Roa | Virtual Assistant Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #C3FBD8, #E5D4ED, #FFD6A5);
+      color: #3A3A2E;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(255, 251, 234, 0.8);
+      color: #3A3A2E;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      backdrop-filter: blur(8px);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #3A3A2E;
+      letter-spacing: 1.5px;
+    }
+
+    nav a {
+      color: #3A3A2E;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #6b4a9f;
+    }
+
+    section {
+      padding: 100px 50px;
+      min-height: 100vh;
+    }
+
+    /* Hero Section */
+    #hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.5);
+      border-radius: 15px;
+      margin-top: 80px;
+      padding: 60px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(6px);
+    }
+
+    #hero img {
+      width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+
+    #hero .content {
+      max-width: 600px;
+    }
+
+    #hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #6b4a9f;
+    }
+
+    #hero p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #3A3A2E;
+    }
+
+    /* About Section */
+    #about {
+      background: #FFFBEA;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3A3A2E;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    #about img {
+      width: 400px;
+      border-radius: 20px;
+      margin-right: 50px;
+    }
+
+    #about .text {
+      max-width: 600px;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #6b4a9f;
+    }
+
+    #about p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+      text-align: justify;
+    }
+
+    /* Tools Section */
+    #tools {
+      text-align: center;
+      background: linear-gradient(135deg, #FFD6A5, #C3FBD8);
+      border-radius: 15px;
+      padding: 80px 50px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      color: #3A3A2E;
+    }
+
+    #tools h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #6b4a9f;
+    }
+
+    .tool-logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .tool-logos img {
+      width: 100px;
+      height: 100px;
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .tool-logos img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Works Section */
+    #works {
+      text-align: center;
+      background: #E5D4ED;
+      border-radius: 15px;
+      padding: 80px 50px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    #works h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #6b4a9f;
+    }
+
+    .work-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .work-gallery img {
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .work-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Contact Section */
+    #contact {
+      background: #FFFBEA;
+      border-radius: 15px;
+      text-align: center;
+      color: #3A3A2E;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    #contact img {
+      width: 400px;
+      margin-bottom: 30px;
+      border-radius: 15px;
+    }
+
+    #contact h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #6b4a9f;
+    }
+
+    #contact p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    #contact a {
+      color: #6b4a9f;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #6b4a9f;
+      color: #FFFBEA;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Jules Emmanuel Roa</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#tools">Tools</a>
+      <a href="#works">My Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="content">
+      <h2>Hello, I'm Jules Emmanuel Roa</h2>
+      <p>
+        A passionate <strong>Virtual Assistant</strong> specializing in
+        <strong>Graphic Design</strong>, <strong>Social Media Management</strong>,
+        <strong>Scheduling</strong>, and <strong>Executive Assistance</strong>.
+        I help businesses and entrepreneurs save time, stay organized, and
+        elevate their brand image through creative visuals and efficient support.
+      </p>
+    </div>
+    <img src="hero.jpg" alt="Jules Emmanuel Roa" />
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <img src="about.png" alt="About Jules" />
+    <div class="text">
+      <h2>About Me</h2>
+      <p>
+        Hi! I’m <strong>Jules Emmanuel Roa</strong>, a passionate <strong>Virtual Assistant</strong> with 
+        <strong>1 year of experience in Social Media Management</strong>. I specialize in creating engaging content, organizing posting schedules, 
+        and helping brands connect with their audiences online.
+        <br /><br />
+        Aside from social media management, I’m also <strong>practicing and continuously learning</strong> other areas such as 
+        <strong>graphic design, scheduling, and executive assistance</strong>. Although I don’t have client experience in these fields yet, 
+        I’m <strong>actively studying, researching, and improving my skills</strong> to become a more well-rounded and reliable assistant.
+        <br /><br />
+        I value <strong>growth, creativity, and consistency</strong>, and I always aim to give my best in every task. My goal is to provide clients 
+        with professional support while expanding my knowledge and abilities along the way.
+        <br /><br />
+        I’m excited to work with businesses and entrepreneurs who appreciate <strong>dedication, learning, and initiative</strong> — because I believe 
+        every project is an opportunity to grow and create meaningful results.
+      </p>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <h2>Tools I Use</h2>
+    <div class="tool-logos">
+      <img src="zoom.jpg" alt="Zoom" />
+      <img src="photoshop.png" alt="Photoshop" />
+      <img src="meta.jpg" alt="Meta" />
+      <img src="google.png" alt="Google Workspace" />
+      <img src="chatgpt.jpg" alt="ChatGPT" />
+      <img src="canva.png" alt="Canva" />
+      <img src="adobe.png" alt="Adobe" />
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <h2>FEW - Social Media Accounts I've Managed</h2>
+    <div class="work-gallery">
+      <img src="ig.jpg" alt="Instagram Design" />
+      <img src="account.jpg" alt="Account Management" />
+      <img src="sprite.jpg" alt="Sprite Design" />
+      <img src="menu.jpg" alt="Menu Design" />
+      <img src="invitation.jpg" alt="Invitation Design" />
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <img src="contact.png" alt="Contact Jules" />
+    <h2>Let's Work Together</h2>
+    <p>
+      📧 Email:
+      <a href="mailto:rjulesemmanuel12work@gmail.com">rjulesemmanuel12work@gmail.com</a><br />
+      📱 Phone: <a href="tel:09502099538">09502099538</a><br />
+      💬 Facebook:
+      <a href="https://www.facebook.com/jules.roa.1" target="_blank">facebook.com/jules.roa.1</a><br /><br />
+      Whether you need help managing your social media accounts, designing
+      marketing materials, or organizing business tasks — I’m ready to help your
+      brand grow and your day run smoother.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Jules Emmanuel Roa | Designed with passion and creativity.
+  </footer>
+</body>
+</html>
